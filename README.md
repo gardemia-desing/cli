@@ -1,5 +1,7 @@
 # Harambee CLI
 
+> [Versión en español](docs/es/README.md)
+
 Takes beneficiary registrations from KoboToolbox or a CSV file, checks them, works out
 who gets how much, and **stages** a disbursement in the
 [Stellar Disbursement Platform](https://stellar.org/sdp) (SDP). Then it brings payment
